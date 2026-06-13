@@ -9,7 +9,7 @@ const outfit = Outfit({
   display: "swap",
 });
 
-const SITE = "https://norden.vercel.app";
+const SITE = "https://norden-mu.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
