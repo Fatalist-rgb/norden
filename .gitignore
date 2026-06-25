@@ -31,4 +31,11 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-.vercel
+# local generated assets and verification artifacts
+/source-assets/
+/norden-*-contact.jpg
+/norden-imagegen-start.txt
+/norden-local-*.png
+/norden-prod-*.png
+*.log
+*.pid

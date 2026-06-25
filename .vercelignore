@@ -1,0 +1,7 @@
+source-assets/
+norden-*-contact.jpg
+norden-imagegen-start.txt
+norden-local-*.png
+norden-prod-*.png
+*.log
+*.pid

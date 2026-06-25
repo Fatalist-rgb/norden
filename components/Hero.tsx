@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section className="hero" id="hero" aria-label="APX hunting line">
       <div className="hero__bg">
-        <img src="/img/cat-hunting.jpg" alt="" />
+        <img src="/img/hero-bg.jpg" alt="" />
       </div>
       <div className="hero__grid" />
       <div className="container">
